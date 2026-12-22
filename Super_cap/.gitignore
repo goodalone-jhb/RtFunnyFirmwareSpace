@@ -1,7 +1,17 @@
-build
-mx.scratch
-!.settings
-!.project
-!.classpath
-!.gitignore
+# 构建输出与临时文件
+build/
+mx.scratch/
+
+# IDE / 工具本机状态（由 STM32Cube 扩展自动生成）
+.settings/
+
+# 操作系统垃圾文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 日志
+*.log
+
+# EDA 导出的网表
 *.tel
